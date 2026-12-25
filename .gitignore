@@ -1,0 +1,8 @@
+*.asi
+*.dll
+*.exe
+*.o
+*.log
+*.heat
+/build/
+previa.png
